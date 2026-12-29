@@ -1,0 +1,17 @@
+{
+ "name": "xss4_slidr",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "point mIoU (4 classes), linear probe",
+ "value": 0.4012,
+ "chance": 0.2745,
+ "first10_loss": 3.65607,
+ "last10_loss": 1.07698,
+ "gpu_h": 0.397,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 16:54",
+ "notes": "SLidR (Sautier et al. 2022): contrast between super-pixels of frozen image features and the matching super-points. Workshop: ResNet-18 (ImageNet) teacher, about 150 colour super-pixels; class IoU [0.951, 0.38, 0.193, 0.081], reference [0.941, 0.11, 0.042, 0.005]; 11999 steps, batch 8; peak VRAM 4.8 GiB; seed 777"
+}
